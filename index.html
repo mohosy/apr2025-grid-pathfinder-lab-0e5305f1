@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grid Pathfinder Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Grid Pathfinder Lab</h1>
+    <p>Build walls, choose start/end, and run shortest-path BFS.</p>
+
+    <div class="toolbar">
+      <button id="mode-wall">mode: wall</button>
+      <button id="mode-start">mode: start</button>
+      <button id="mode-end">mode: end</button>
+      <button id="run">run bfs</button>
+      <button id="random">random walls</button>
+      <button id="clear">clear walls</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <p id="status">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
